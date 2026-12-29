@@ -1,0 +1,23 @@
+.DS_Store
+node_modules/
+dist/
+release/
+*.log
+.env
+.env.*
+!.env.example
+
+# Local reference material, separate tooling and analysis outputs
+/resource/
+/rea/
+/docs/evidence/
+/docs/MemoSpace.md
+
+# Local application profiles and signing files
+devices.json
+backups.json
+transfers.json
+huawei.json
+remote.json
+*.p12
+*.mobileprovision

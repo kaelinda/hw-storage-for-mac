@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="blue" x1="0.3" x2="0.7" y1="0" y2="1">
+      <stop stop-color="#38b8ff"/>
+      <stop offset=".46" stop-color="#1679ff"/>
+      <stop offset="1" stop-color="#1642cb"/>
+    </linearGradient>
+    <radialGradient id="shine" cx=".12" cy=".03" r=".9">
+      <stop stop-color="#94faff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#007dff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".5"/>
+      <stop offset=".42" stop-color="#fff" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#001983" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="1" x2=".86" y2="0">
+      <stop stop-color="#82bcfc"/>
+      <stop offset=".26" stop-color="#c5e3ff"/>
+      <stop offset=".75" stop-color="#eaf7ff"/>
+      <stop offset="1" stop-color="#cbe3ff"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".7" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#d5e9ff"/>
+    </linearGradient>
+    <linearGradient id="light" x1=".4" x2=".6" y1="0" y2="1">
+      <stop stop-color="#6cffe7"/>
+      <stop offset="1" stop-color="#00c8b0"/>
+    </linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="2">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <path id="tile" d="M382 101H642C749 101 813 107 865 159S923 275 923 382V642C923 749 917 813 865 865S749 923 642 923H382C275 923 211 917 159 865S101 749 101 642V382C101 275 107 211 159 159S275 101 382 101Z"/>
+    <g id="drive">
+      <path fill="url(#lid)" d="M236 409Q236 386 247 368L293 294Q311 265 348 265H676Q713 265 731 294L777 368Q788 386 788 409V440H236Z"/>
+      <rect x="236" y="358" width="552" height="151" rx="53" fill="#94c4fc"/>
+      <rect x="236" y="352" width="552" height="149" rx="53" fill="url(#panel)"/>
+      <rect x="302" y="412" width="162" height="29" rx="14.5" fill="#1d6cea"/>
+      <circle cx="697" cy="427" r="32" fill="#0c5dbf"/>
+      <circle cx="697" cy="427" r="22" fill="url(#light)"/>
+    </g>
+  </defs>
+  <use xlink:href="#tile" fill="#00195b" opacity=".26" transform="translate(0 16)" filter="url(#shadow)"/>
+  <use xlink:href="#tile" fill="url(#blue)"/>
+  <use xlink:href="#tile" fill="url(#shine)" stroke="url(#edge)" stroke-width="5"/>
+  <rect x="250" y="650" width="524" height="155" rx="67" fill="#061a89" opacity=".47" filter="url(#shadow)"/>
+  <use xlink:href="#drive" y="258"/>
+  <rect x="246" y="373" width="532" height="149" rx="58" fill="#013cb0" opacity=".34" filter="url(#shadow)"/>
+  <use xlink:href="#drive" y="-8"/>
+</svg>
